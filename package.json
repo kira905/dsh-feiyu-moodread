@@ -1,0 +1,33 @@
+{
+  "name": "dsh-feiyu-moodread",
+  "version": "0.1.2",
+  "author": "kira905",
+  "homepage": "https://github.com/kira905/dsh-feiyu-moodread#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kira905/dsh-feiyu-moodread.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kira905/dsh-feiyu-moodread/issues"
+  },
+  "description": "情绪读数外挂注入器：只读心情插件的 state.json，往系统提示塞「读数→反应强度」映射表 + 当前读数一行 + 口吻段（v0.1.2 起：voiceText，小剂量 few-shot）。一行 persona 都不碰。零 npm 依赖。（v0.1.1：删 minor 闸门改累计阈值 reportStep、last.json 存快照、档名对齐心情插件；v0.1.2：加第三段口吻 feiyu-moodread-voice order 895）",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "toggle.mjs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

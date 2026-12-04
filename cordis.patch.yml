@@ -1,0 +1,12 @@
+# dsh-feiyu-moodread —— bundle patch（插件自带的挂载声明）
+#
+# 装上之后，profile 只要在 `dsh.profile.bundles` 里列出 `dsh-feiyu-moodread` 即生效，
+# 不用再手改 profile 自己的 cordis.patch.yml。
+#
+# 它只做一件事：从心情插件（dsh-feiyu-mood）的 state.json 读出结构化读数，
+# 往系统提示里塞两段 —— 静态段「读数 → 反应强度」映射表（order 891，每轮同文）
+# + 动态段当前读数一行（order 910，只在该份 updatedAt 变了时出现）。
+# 不改 persona、不改心情插件、不写别人家的 state.json。
+- insert:
+    - id: feiyu-moodread
+      name: dsh-feiyu-moodread

@@ -1,0 +1,15 @@
+node_modules/
+
+# 备份 / 临时 / 产物
+*.bak
+*.bak-*
+*.bak.*
+.tmp/
+_tmp/
+*.log
+dist/
+coverage/
+
+# 系统
+.DS_Store
+Thumbs.db
